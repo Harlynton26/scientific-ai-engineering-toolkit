@@ -1,5 +1,5 @@
 # Scientific AI Engineering Toolkit
-
+[![Continuous Integration](https://github.com/Harlynton26/scientific-ai-engineering-toolkit/actions/workflows/ci.yml/badge.svg)](https://github.com/Harlynton26/scientific-ai-engineering-toolkit/actions/workflows/ci.yml)
 A practical portfolio demonstrating human-directed multi-agent engineering, meta-prompting, context management, scientific software validation, and reproducible development practices.
 
 ## Overview
