@@ -1,0 +1,33 @@
+{
+  "name": "scientific-ai-engineering-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Practical demonstrations of human-directed multi-agent engineering, scientific validation, and reproducible software development.",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "author": "Lynda Speece",
+  "license": "UNLICENSED",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Harlynton26/scientific-ai-engineering-toolkit.git"
+  },
+  "keywords": [
+    "typescript",
+    "scientific-computing",
+    "ai-assisted-engineering",
+    "context-engineering",
+    "agent-governance",
+    "scientific-validation",
+    "automated-testing"
+  ],
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
